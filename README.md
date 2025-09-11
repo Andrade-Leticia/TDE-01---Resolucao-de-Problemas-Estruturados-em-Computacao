@@ -36,9 +36,13 @@ O projeto desenvolvido implementa:
 ## Estrutura do Projeto
 
 ┣ 📜 Main.java → Menu interativo (Pilha, Fila, Merge)
+
 ┣ 📜 Pilha.java → Implementação da Pilha com lista encadeada
+
 ┣ 📜 Fila.java → Implementação da Fila com lista encadeada
+
 ┣ 📜 Merge.java → Funções de merge (listas encadeadas e vetores)
+
 ┗ 📜 README.md → Documentação do projeto
 
 ---
@@ -136,15 +140,25 @@ Gerencia um menu interativo para acessar as funcionalidades do programa.
 
 - Exemplo de saída do Main:
  MENU PRINCIPAL
+
 1 Inserir elemento na PILHA
+
 2 Remover elemento da PILHA
+
 3 Mostrar PILHA
+
 4 Inserir elemento na FILA
+
 5 Remover elemento da FILA
+
 6 Mostrar FILA
+
 7 Merge de FILAS (listas encadeadas)
+
 8 Merge de VETORES ordenados
+
 0 Sair
+
 Escolha uma opção:
 
 --
