@@ -1,3 +1,4 @@
+
 import java.util.Scanner;
 
 public class Main {
@@ -23,10 +24,18 @@ public class Main {
             System.out.println("8 Merge de VETORES ordenados");
             System.out.println("0 Sair");
             System.out.print("Escolha uma opção: ");
+            while (!entrada.hasNextInt()){
+                System.out.println("Opção inválida. Selecione uma opção do menu.");
+                entrada.next();
+            }
             opcao = entrada.nextInt();
 
             if (opcao == 1) {
                 System.out.print("Digite o valor para inserir na pilha: ");
+                while (!entrada.hasNextInt()){
+                    System.out.println("Por favor, digite um valor válido (Números inteiros).");
+                    entrada.next();
+                }
                 int valor = entrada.nextInt();
                 pilha.insere(valor);
 
@@ -38,6 +47,10 @@ public class Main {
 
             } else if (opcao == 4) {
                 System.out.print("Digite o valor para inserir na fila: ");
+                while (!entrada.hasNextInt()){
+                    System.out.println("Por favor, digite um valor válido (Números inteiros).");
+                    entrada.next();
+                }
                 int valor = entrada.nextInt();
                 fila.insere(valor);
 

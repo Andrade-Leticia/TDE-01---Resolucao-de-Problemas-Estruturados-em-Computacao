@@ -3,27 +3,27 @@ class Merge {
     // Merge de duas FILAS (listas encadeadas ordenadas)
     public static Fila mergeFilas(Fila a, Fila b) {
         Fila c = new Fila();
-        NoFila atualA = a.inicio;
-        NoFila atualB = b.inicio;
+        Integer valorA = a.remove();
+        Integer valorB = b.remove();
 
-        while (atualA != null && atualB != null) {
-            if (atualA.valor <= atualB.valor) {
-                c.insere(atualA.valor);
-                atualA = atualA.proximo;
+        while (valorA != null && valorB != null) {
+            if (valorA <= valorB) {
+                c.insere(valorA);
+                valorA = a.remove();
             } else {
-                c.insere(atualB.valor);
-                atualB = atualB.proximo;
+                c.insere(valorB);
+                valorB = b.remove();
             }
         }
 
-        while (atualA != null) {
-            c.insere(atualA.valor);
-            atualA = atualA.proximo;
+        while (valorA != null) {
+            c.insere(valorA);
+            valorA = a.remove();
         }
 
-        while (atualB != null) {
-            c.insere(atualB.valor);
-            atualB = atualB.proximo;
+        while (valorB != null) {
+            c.insere(valorB);
+            valorB = a.remove();
         }
 
         return c;
@@ -32,9 +32,7 @@ class Merge {
     // Merge de dois VETORES ordenados
     public static int[] mergeVetores(int[] a, int tamanhoA, int[] b, int tamanhoB) {
         int[] c = new int[tamanhoA + tamanhoB];
-        int i = 0;
-        int j = 0;
-        int k = 0;
+        int i = 0, j = 0, k = 0;
 
         while (i < tamanhoA && j < tamanhoB) {
             if (a[i] <= b[j]) {
