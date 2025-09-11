@@ -93,12 +93,17 @@ class Pilha {
 }
 - Exemplo de uso para o código:
 Pilha pilha = new Pilha();
+
 pilha.insere(5);
+
 pilha.insere(10);
+
 pilha.insere(15);
+
 pilha.imprime();
 
 pilha.remove();
+
 pilha.imprime();
 
 ## Fila.java
@@ -107,12 +112,17 @@ A classe Fila implementa inserção no final, remoção no início e impressão 
 
 - Exemplo de uso para o código:
 Fila fila = new Fila();
+
 fila.insere(10);
+
 fila.insere(20);
+
 fila.insere(30);
+
 fila.imprime();
 
 fila.remove();
+
 fila.imprime();
 
 ## Merge.java
@@ -124,14 +134,21 @@ Contém dois métodos principais:
 
 - Exemplo de saída do merge das filas:
 Fila A:
+
 Elementos da fila: 12 35 52 64
+
 Fila B:
+
 Elementos da fila: 5 15 23 55 75
+
 Resultado do Merge (Fila C):
+
 Elementos da fila: 5 12 15 23 35 52 55 64 75
 
 - Exemplo de saída do merge dos vetores:
+- 
 Resultado do Merge de vetores:
+
 5 12 15 23 35 52 55 64 75
 
 ## Main.Java
@@ -139,6 +156,7 @@ Resultado do Merge de vetores:
 Gerencia um menu interativo para acessar as funcionalidades do programa.
 
 - Exemplo de saída do Main:
+
  MENU PRINCIPAL
 
 1 Inserir elemento na PILHA
